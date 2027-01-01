@@ -1,27 +1,27 @@
-<img src="logo.png" alt="smolretro logo" width="128">
+<img src="logo.png" alt="SmolRetro logo" width="128">
 
-# smolretro
+# SmolRetro
 
-**"Can it run DOS?"** Yes. Next question.
+Old guests run poorly under KVM and other hypervisors. Therefore it's time to integrate some emulators into the usual web
+interface.
 
-smolretro is for retro machines living in your cluster, as guests, next to the serious ones. Your 486 finally gets
-a proper place: a server closet.
+## Current state
 
-## Does it work?
+The project is in the planning state, therefore there are no binaries or working builds yet.
 
-ToDo. This is a plan with a logo. The floppy drive is the best part.
+> Important! This is a test-only project. Please don't use it in production, because it's not tested enough.
 
-## The plan
+## Planned features
 
-- **First:** PCs from the good old beige days, with [86Box](https://86box.net).
-- **Later:** SPARC, PowerPC and other machines your colleagues have never seen, with QEMU.
+- Old PCs with [86Box](https://86box.net), for example with DOS or Windows 95
+- Later other machines too, like SPARC and PowerPC, with QEMU
 
-## Why?
+## Contributing
 
-Some people have an old machine that still runs something important. The rest of us just miss the floppy noise.
+If you find a bug or have an idea, feel free to open an issue.
 
 ## License
 
-GPL-3.0-only, see [LICENSE](LICENSE). No warranty, not even a smol one.
+This project is licensed under the GNU General Public License v3.0 (GPL-3.0-only), see [LICENSE](LICENSE).
 
-Part of [FewNodes](https://github.com/fewnodes): tools for smol on-prem systems.
+It's part of [FewNodes](https://github.com/fewnodes), a few tools for small clusters.
